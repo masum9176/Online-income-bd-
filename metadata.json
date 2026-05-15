@@ -1,0 +1,8 @@
+{
+  "name": "Online Income BD",
+  "description": "A modern, professional guide to earning online in Bangladesh, covering freelancing, YouTube, affiliate marketing, AI tools, and blogging.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
